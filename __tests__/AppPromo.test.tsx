@@ -16,9 +16,12 @@ describe("AppPromo", () => {
     );
   });
 
-  it("el pie dice que es un producto de Miralab", () => {
+  it("el pie enlaza a la privacidad propia y no menciona a terceros", () => {
     render(<SiteFooter />);
-    expect(screen.getByText(/Matchpoint es un producto de/)).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Miralab" })).toHaveAttribute("href", "https://miralab.ar");
+    expect(screen.getByRole("link", { name: "Política de privacidad" })).toHaveAttribute(
+      "href",
+      "/privacy",
+    );
+    expect(screen.queryByText(/Miralab/i)).toBeNull();
   });
 });

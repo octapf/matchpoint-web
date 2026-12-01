@@ -39,7 +39,7 @@ export default function TerminosYCondicionesPage() {
           <section>
             <h2 className="mb-2 text-base font-semibold text-mp-text">Enlaces externos</h2>
             <p>
-              Los enlaces a sitios de terceros (por ejemplo Miralab) son independientes de Matchpoint; su
+              Los enlaces a sitios de terceros son independientes de Matchpoint; su
               contenido y políticas son responsabilidad de sus titulares.
             </p>
           </section>

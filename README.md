@@ -2,8 +2,6 @@
 
 Web companion for [Matchpoint](https://github.com/miralab-ar/matchpoint): browse **public** beach volleyball tournaments, teams, matches, and standings in the browser. It consumes the **same** Matchpoint backend (Vercel serverless API + MongoDB Atlas)—**no database credentials in the client**; all data flows over HTTPS like the mobile app.
 
-**By [Miralab](https://miralab.ar)**
-
 ---
 
 ## Who this is for
@@ -84,10 +82,10 @@ Open [http://localhost:3000](http://localhost:3000).
 
 | Variable | Required | Description |
 |----------|----------|-------------|
-| `NEXT_PUBLIC_MATCHPOINT_API_URL` | Yes | Origin of the Matchpoint deployment **without** a trailing slash (e.g. `https://<your-api-project>.vercel.app`). It is the API backend from the [matchpoint](https://github.com/miralab-ar/matchpoint) repo, **not** the URL of this site (`https://matchpoint.miralab.ar`). |
+| `NEXT_PUBLIC_MATCHPOINT_API_URL` | Yes | Origin of the Matchpoint deployment **without** a trailing slash (e.g. `https://<your-api-project>.vercel.app`). It is the API backend from the [matchpoint](https://github.com/miralab-ar/matchpoint) repo, **not** the URL of this site (`https://matchpoint.frangipani.dev`). |
 | `NEXT_PUBLIC_TOURNAMENT_POLL_MS` | No | On **tournament detail**, re-fetch interval in ms (clamped 5 000–120 000). Default **15 000** (15s) if unset. Set **`0`** to disable background refresh. |
 
-If Matchpoint uses **`CORS_ALLOWED_ORIGINS`**, add this site’s origin (e.g. `https://matchpoint.miralab.ar` or your Vercel preview URL).
+If Matchpoint uses **`CORS_ALLOWED_ORIGINS`**, add this site’s origin (e.g. `https://matchpoint.frangipani.dev` or your Vercel preview URL).
 
 ---
 
@@ -122,6 +120,17 @@ After that:
 **Already have a Vercel project without Git?** → Project **Settings → Git** → **Connect Git Repository**, choose this repo and **Production Branch** `main`.
 
 Optional: **Settings → Domains** for a custom hostname.
+
+---
+
+## Legal pages
+
+Privacy policy and account deletion (the URLs used in the Google Play listing) live in this site:
+
+- `/privacy` (es) · `/en/privacy` (en)
+- `/delete-account` (es) · `/en/delete-account` (en)
+
+Texts are in `lib/legal/content.ts`; site URL and contact email are single constants in `lib/site.ts`.
 
 ---
 

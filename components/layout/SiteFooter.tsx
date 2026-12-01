@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { PRIVACY_PATH } from "@/lib/site";
 
 export function SiteFooter() {
   const year = new Date().getFullYear();
@@ -14,20 +15,6 @@ export function SiteFooter() {
         <span aria-hidden className="text-mp-text-muted/50">
           ·
         </span>
-        <span>
-          Matchpoint es un producto de{" "}
-          <a
-            href="https://miralab.ar"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-mp-text-secondary underline-offset-2 transition-colors hover:text-mp-yellow hover:underline"
-          >
-            Miralab
-          </a>
-        </span>
-        <span aria-hidden className="text-mp-text-muted/50">
-          ·
-        </span>
         <Link
           href="/terminos-y-condiciones"
           className="text-mp-text-secondary underline-offset-2 transition-colors hover:text-mp-yellow hover:underline"
@@ -37,14 +24,12 @@ export function SiteFooter() {
         <span aria-hidden className="text-mp-text-muted/50">
           ·
         </span>
-        <a
-          href="https://miralab.ar/es/matchpoint/privacy"
-          target="_blank"
-          rel="noopener noreferrer"
+        <Link
+          href={PRIVACY_PATH.es}
           className="text-mp-text-secondary underline-offset-2 transition-colors hover:text-mp-yellow hover:underline"
         >
           Política de privacidad
-        </a>
+        </Link>
       </p>
     </footer>
   );
